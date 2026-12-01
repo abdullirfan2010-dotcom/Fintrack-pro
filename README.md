@@ -1,71 +1,91 @@
-# 💰 FinTrack Pro — Expense Tracker
+# FinTrack Pro — Personal Finance Suite
 
-**Track Your Money. Manage Your Future.**
-
-FinTrack Pro is a modern desktop-based Expense Tracker application built with Python. It is designed to help users manage their personal finances, track income and expenses, and monitor their available balance through a clean and professional graphical interface.
-
-## ✨ Features
-
-- **Income Management** — Record and manage income.
-- **Expense Management** — Track daily expenses.
-- **Transaction Records** — View recorded financial transactions.
-- **Total Income** — Calculate total earnings.
-- **Total Expenses** — Calculate overall spending.
-- **Available Balance** — Monitor remaining money.
-- **Modern GUI** — Professional dark-themed desktop interface.
-
-## 🛠️ Technologies Used
-
-- Python
-- CustomTkinter
-- Tkinter
-
-## 🎨 Design
-
-FinTrack Pro follows a modern fintech-inspired design approach featuring:
-
-- Midnight Graphite dark theme
-- Electric Teal accent colors
-- Clean dashboard layout
-- Professional typography
-- Minimal and user-friendly interface
-
-## 🚀 Installation & Setup
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/abdullirfan2010-dotcom/Fintrack-pro.git
-```
-
-**2. Navigate to the project folder**
-
-```bash
-cd Fintrack-pro
-```
-
-**3. Install dependencies**
-
-```bash
-pip install customtkinter
-```
-
-**4. Run the application**
-
-```bash
-python expense_tracker_gui.py
-```
-
-## 📌 Project Status
-
-Currently under development. More features and improvements will be added in future updates.
-
-## 👨‍💻 Developer
-
-**Abdullah Irfan**
-
-GitHub: [abdullirfan2010-dotcom](https://github.com/abdullirfan2010-dotcom)
+A modern, dark-themed desktop **Personal Finance & Expense Tracker** built with **Python**, **CustomTkinter**, and **Matplotlib**. Designed with an Obsidian & Electric Teal FinTech interface for tracking income, expenses, budgets, and monthly cashflow analytics locally.
 
 ---
 
-*FinTrack Pro — Track Smart. Spend Wisely.*
+## Features
+
+- **Interactive Dashboard**:
+  - Real-time KPI cards for **Total Income**, **Total Expenses**, **Net Balance**, and **Savings Rate**.
+  - **6-Month Cashflow Bar Chart** comparing Income, Expenses, and Net cashflow.
+  - **Expense Breakdown Donut Chart** showing category-wise spending share.
+  - Live **Monthly Budget Health** progress bar and **Recent Transactions** feed.
+- **Dedicated Income & Expense Managers**:
+  - Type-specific KPIs (Total, This Month, Top Category, Average Entry).
+  - Tailored categories (`Salary`, `Freelance`, `Business`, `Investment`, `Bonus`, `Gift` for Income; `Food`, `Transport`, `Shopping`, `Bills`, `Education`, `Health`, `Entertainment`, `Housing` for Expenses).
+  - Category distribution chart and progress bars.
+- **Full Transaction Ledger (`Records`)**:
+  - Live instant search across description, category, and amount.
+  - Filter by **Type**, **Category**, and **Month**, plus sorting (`Newest First`, `Oldest First`, `Amount: High to Low`, `Amount: Low to High`).
+  - Filtered totals summary (count, income, expenses, net).
+  - **Add**, **Edit** (including date & time), **Repeat**, **Delete**, and **Export Filtered CSV**.
+- **Monthly Reports & Exports**:
+  - Period selector (`All Months` or any `YYYY-MM`).
+  - Category summary table (transaction count, total spent, % share) and highest expenses list.
+  - Export formatted `.txt` financial statements or `.csv` spreadsheets.
+- **Budget Planner**:
+  - Set an **Overall Monthly Budget** and per-category monthly spending caps.
+  - Color-coded progress bars (Emerald `< 75%`, Amber `75–99%`, Coral Red `>= 100%`) saved automatically to `budgets.json`.
+
+---
+
+## Project Structure
+
+```text
+expense tracker/
+├── expense_tracker_gui_final.py   # Main FinTrack Pro GUI application
+├── transactions.json              # Local JSON transaction storage (sample data included)
+├── gui_expense_tracker.py         # Earlier GUI prototype (v2.0)
+├── expense_tracker.py             # Original CLI version (v1.0)
+└── README.md                      # Project documentation
+```
+
+> `budgets.json` is automatically created in the project directory when you configure monthly budget limits.
+
+---
+
+## Tech Stack
+
+- **Language:** Python 3.8+
+- **GUI Framework:** CustomTkinter
+- **Charts & Visualization:** Matplotlib (`FigureCanvasTkAgg`)
+- **Data Storage:** Local JSON (`transactions.json`, `budgets.json`) & CSV/TXT exports
+
+---
+
+## Getting Started
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/<your-username>/<your-repo-name>.git
+cd "<your-repo-name>"
+```
+
+### 2. Install Dependencies
+```bash
+pip install customtkinter matplotlib
+```
+
+### 3. Run the Application
+```bash
+python expense_tracker_gui_final.py
+```
+
+---
+
+## Screenshots
+
+> Add your app screenshots in a `screenshots/` folder and link them here:
+>
+> ```markdown
+> ![Dashboard](screenshots/dashboard.png)
+> ![Records](screenshots/records.png)
+> ![Monthly Reports](screenshots/reports.png)
+> ```
+
+---
+
+## License
+
+This project is open-source and available under the [MIT License](LICENSE).
